@@ -1,0 +1,124 @@
+/* .about-page {
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* Hero Banner */
+.about-hero {
+  position: relative;
+  background: url("https://img.freepik.com/free-photo/blur-hospital_1203-7974.jpg")
+    no-repeat center center/cover;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.hero-overlay h1 {
+  color: #fff;
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero-overlay p {
+  color: #eee;
+  font-size: 18px;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* Section Layout */
+.about-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 60px 10%;
+}
+
+.about-section.reverse {
+  flex-direction: row-reverse;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  font-size: 28px;
+  color: #0077cc;
+  margin-bottom: 15px;
+}
+
+.about-text p {
+  font-size: 17px;
+  line-height: 1.6;
+  color: #444;
+}
+
+.about-image {
+  flex: 1;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Why Choose Us */
+.why-choose {
+  background: #f9f9f9;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.why-choose h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #0077cc;
+}
+
+.choose-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.choose-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+  text-align: center;
+  max-width: 300px;
+}
+
+.choose-card:hover {
+  transform: translateY(-8px);
+}
+
+.choose-card img {
+  width: 70px;
+  margin-bottom: 15px;
+}
+
+.choose-card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.choose-card p {
+  font-size: 15px;
+  color: #666;
+} */
